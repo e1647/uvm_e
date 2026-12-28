@@ -1,0 +1,1 @@
+specman -p "load uvm_flow/examples/big_system_top.e; test" -gui &

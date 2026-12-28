@@ -1,0 +1,27 @@
+# Files from the original UVM e archive that must NOT be committed, because
+# their licensing is unclear or conflicts with Apache-2.0.
+#
+# New release: extract it over this directory and review what git reports.
+# Remove an entry here only after reviewing the files it covers.
+
+# Explicit restrictions on copying or redistribution
+/uvm_examples/xbus_e/tb/clkgen.v
+/uvm_lib/uvm_lp/code_creator/tcl/cpfreader.tcl
+/uvm_lib/vr_ad/examples/sc_examples/sc_models/sc_register.h
+
+# Encrypted files
+/uvm_lib/eunit/code_creator/
+/uvm_lib/uvm_lp/code_creator/
+
+# No Apache header, and an author who may be from outside Cadence
+/uvm_lib/vr_ad/utils/config_tool/
+
+# Not reviewed in detail, or depends on files listed above
+/uvm_lib/eunit/
+/uvm_lib/uvm_lp/
+/uvm_lib/uvm_scbd/examples/power_aware/
+/uvm_lib/vr_ad/examples/power_aware/
+/uvm_lib/vr_ad/examples/sc_examples/
+
+# Empty archive left in the original package
+/uvm_e.tar

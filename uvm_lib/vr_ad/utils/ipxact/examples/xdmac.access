@@ -1,0 +1,7 @@
+# User must enter the data in this file and keep it up to date!
+# Any lines starting with '#' are comments and are ignored.
+# All other lines must be blank, or match <register_instance> = <vr_ad_access_kind>
+# Note that you must use the full path to the register, as defined in the XML file
+
+XDMAC/xdmac/dma_eth/queue_submit = RW
+XDMAC/xdmac/dma_eth/command/dma_transfer_target = RW1S

@@ -1,0 +1,1 @@
+specman -c "load uvm_scbd/examples/simple_in_order_test;test"

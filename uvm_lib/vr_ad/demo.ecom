@@ -1,0 +1,4 @@
+   trace seq;
+   test -seed=1;
+   
+   

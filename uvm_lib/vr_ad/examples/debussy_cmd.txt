@@ -1,0 +1,26 @@
+srcSourceCodeView
+srcResizeWindow 36 37 863 557
+simEnable 1
+simRun
+simBlockCmd
+simSendCommand { $sn("test"); }
+simBlockCmd
+srcDeselectAll -win $_nTrace1
+wvCreateWindow
+wvResizeWindow -win $_nWave2 53 72 961 680
+wvRestoreSignal -win $_nWave2 \
+           "./xcore.rc"
+srcSelect -win $_nTrace1 -range {26 26 5 6 1 1}
+srcSelect -win $_nTrace1 -range {26 26 5 6 1 1}
+srcSelect -win $_nTrace1 -range {26 26 5 6 1 1}
+srcSelect -win $_nTrace1 -range {26 26 5 6 1 1}
+srcSelect -win $_nTrace1 -range {26 26 5 7 1 1}
+srcSelect -win $_nTrace1 -range {26 26 5 8 1 1}
+srcSelect -win $_nTrace1 -range {26 26 5 8 1 1}
+srcSelect -win $_nTrace1 -range {26 26 5 8 1 1}
+srcSelect -win $_nTrace1 -range {26 26 5 8 1 1}
+srcSelect -win $_nTrace1 -range {26 26 5 9 1 1}
+srcSelect -win $_nTrace1 -range {26 26 5 10 1 1}
+
+
+

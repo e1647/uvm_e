@@ -1,0 +1,61 @@
+<xsd:schema xmlns:vendorExtensions="$VR_AD/ipxact/schema" 
+xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+targetNamespace="$$VR_AD/ipxact/schema" 
+elementFormDefault="qualified" attributeFormDefault="qualified">
+
+	<xsd:element name="collect_coverage">
+		<xsd:simpleType>
+			<xsd:restriction base="xsd:token">
+				<xsd:enumeration value="cov"/>
+				<xsd:enumeration value="cov_rw"/>
+				<xsd:enumeration value="cov_r"/>
+				<xsd:enumeration value="cov_w"/>
+				<xsd:enumeration value="cov_none"/>				
+			</xsd:restriction>
+		</xsd:simpleType>
+	</xsd:element>
+
+	<xsd:element name="access_policy">
+		<xsd:annotation>
+		<xsd:documentation>list of possible access policies as an enumerated list.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:simpleType>
+		   <xsd:restriction base="xsd:token">
+			<xsd:enumeration value="RW1C"/>
+			<xsd:enumeration value="RW1S"/>
+			<xsd:enumeration value="RC"/>
+			<xsd:enumeration value="RCW"/>
+			<xsd:enumeration value="RS"/>
+			<xsd:enumeration value="RSW"/>
+			<xsd:enumeration value="RWonce"/>
+			<xsd:enumeration value="RWo"/>
+			<xsd:enumeration value="Wonce"/>
+			<xsd:enumeration value="Wo"/>
+			<xsd:enumeration value="RW0C"/>
+			<xsd:enumeration value="RW0S"/>
+			<xsd:enumeration value="RWC"/>
+			<xsd:enumeration value="RWS"/>
+			<xsd:enumeration value="RW1T"/>
+			<xsd:enumeration value="RW0T"/>
+			<xsd:enumeration value="R0W"/>
+			<xsd:enumeration value="R1W"/>
+			<xsd:enumeration value="USER"/>
+			<xsd:enumeration value="UM"/>
+			<xsd:enumeration value="RW"/>
+			<xsd:enumeration value="R"/>
+			<xsd:enumeration value="W"/>
+			<xsd:enumeration value="OFF"/>
+			<xsd:enumeration value="ACP_NONE"/>
+		   </xsd:restriction>
+		</xsd:simpleType>
+	</xsd:element>
+	<xsd:element name="hdl_path" type="xsd:string"/>
+	<xsd:element name="endianess">
+		<xsd:simpleType>
+			<xsd:restriction base="xsd:token">
+				<xsd:enumeration value="little"/>
+				<xsd:enumeration value="big"/>
+			</xsd:restriction>
+		</xsd:simpleType>
+	</xsd:element>
+

@@ -1,0 +1,6 @@
+PATH xbus_evc_demo.bus_monitor.data_start +rw
+PATH xbus_evc_demo.bus_monitor.reset_ended +rw 
+PATH xbus_evc_demo.bus_monitor.transfer_end +rw
+PATH xbus_evc_demo.clock_and_reset.clock_count_expired +rw
+
+

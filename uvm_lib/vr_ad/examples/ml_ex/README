@@ -1,0 +1,43 @@
+                                        README 
+                                       ========
+
+This directory contains examples demonstrating usage of vr_ad in Mixed Language
+verification environment.
+
+
+* Contains
+
+   env.e                  : Definition of a memor & register model, to be used in the demos
+   vr_ad_calls_sv_test.e  : A test of a vr_ad sequence. vr_ad is connected to an external sequecner
+
+   sv_checker.sv          : A SystemVerilog class calling vr_ad api for monitoring and driving
+   sv_seqer.sv            : A SystemVerilog class implements a port, connected to the vr_ad, getting 
+                            requests for driving read/write on the bus
+ 
+   demo.sh                : Two modes:
+                                 demo.sh SV_TOP   : SV calling vr_ad api
+                                 demo.sh SV_SEQER : vr_ad calling SV
+   README                 : This file
+
+
+* Demo #1: SV Calling vr_ad 
+
+   $VR_AD/examples/ml_ex/demo.sh SV_TOP
+
+  
+  A checker implemented in SystemVerilog getting data from the register models implemented in e, 
+  and also calls the vr_ad to perform read/write to to DUT.
+
+
+
+* Demo #2: vr_ad Calling SV
+
+  $VR_AD/examples/ml_ex/demo.sh SV_SEQER
+
+  
+  The vr_ad sequecne driver passes requests for read/write to a SV sequencer
+
+
+
+
+

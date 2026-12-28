@@ -1,0 +1,92 @@
+Magic 271485
+Revision 5.3v12
+
+; Window Layout <x> <y> <width> <height> <signalwidth> <valuewidth>
+; File list:
+; openDirFile [-d delimiter] [-s time_offset] [-rf auto_bus_rule_file] path_name file_name
+openDirFile -d / "./" "verilog.fsdb"
+
+; file time scale:
+; fileTimeScale ### s|ms|us|ns|ps
+
+; signal spacing:
+signalSpacing 3
+
+; windowTimeUnit is used for zoom, cursor & marker
+; waveform viewport range
+cursor 0.000000
+marker 0.000000
+
+; user define markers
+; userMarker time_pos marker_name
+; visible top row signal index
+top 0
+; marker line index
+markerPos 21
+
+; event list
+; addEvent event_name event_expression
+; curEvent event_name
+
+
+
+COMPLEX_EVENT_BEGIN
+
+
+COMPLEX_EVENT_END
+
+
+
+; toolbar current search type
+; curSTATUS search_type
+curSTATUS ByChange
+
+
+addGroup "G1"
+activeDirFile "./" "verilog.fsdb"
+addSignal -h 15 -UNSIGNED -HEX /xsoc_tb/base_addr[15:8]
+addSignal -h 15 -UNSIGNED -HEX -holdScope xbus_addr[15:0]
+addSignal -h 15 -holdScope xbus_bip
+addSignal -h 15 -holdScope xbus_clock
+addSignal -h 15 -UNSIGNED -HEX -holdScope xbus_data[7:0]
+addSignal -h 15 -holdScope xbus_error
+addSignal -h 15 -holdScope xbus_gnt_master_0
+addSignal -h 15 -holdScope xbus_read
+addSignal -h 15 -holdScope xbus_req_master_0
+addSignal -h 15 -holdScope xbus_reset
+addSignal -h 15 -UNSIGNED -HEX -holdScope xbus_size[1:0]
+addSignal -h 15 -holdScope xbus_start
+addSignal -h 15 -holdScope xbus_wait
+addSignal -h 15 -holdScope xbus_write
+addSignal -h 15 -holdScope xserial_a_rx_clock
+addSignal -h 15 -holdScope xserial_a_rx_data
+addSignal -h 15 -holdScope xserial_a_tx_data
+addSignal -h 15 -holdScope xserial_b_rx_clock
+addSignal -h 15 -holdScope xserial_b_rx_data
+addSignal -h 15 -holdScope xserial_b_tx_data
+addSignal -h 15 -holdScope xserial_tx_clock
+addGroup "G2"
+
+; grid status
+; gridSignal signal_name
+; gridEdge 0 | 1
+; gridCount
+; gridCycleTime from to cycleTime
+
+; getSignalForm Scope Hierarchy Status
+; active file of getSignalForm
+activeDirFile "./" "verilog.fsdb"
+
+GETSIGNALFORM_SCOPE_HIERARCHY_BEGIN
+getSignalForm close
+
+"/specman"
+
+SCOPE_LIST_BEGIN
+"/specman"
+"/xsoc_tb"
+SCOPE_LIST_END
+
+GETSIGNALFORM_SCOPE_HIERARCHY_END
+
+

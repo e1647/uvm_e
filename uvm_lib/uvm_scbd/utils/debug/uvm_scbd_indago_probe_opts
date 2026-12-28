@@ -1,0 +1,1 @@
+-ignore_e_methods="uvm_scoreboard.*wrap* uvm_scoreboard.*generic* uvm_scoreboard.add_item uvm_scoreboard.set_current_originator uvm_scoreboard.set_current_port uvm_scoreboard.process_transaction   uvm_scoreboard.process_monitored_transaction  uvm_scoreboard.handle_transaction uvm_scoreboard.get_add_pw uvm_scoreboard.get_match_pw uvm_scoreboard.match_item " 

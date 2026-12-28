@@ -1,0 +1,1 @@
+-ignore_e_methods="vr_ad_*.*wrap vr_ad*.set_static* vr_ad*.get_access* vr_ad*.update_access*  vr_ad*.get*mask* vr_ad*.*internal* vr_ad_*.get*static* vr_ad*.create_static* vr_ad*.get_fields_info  vr_ad*.*msg*" 
