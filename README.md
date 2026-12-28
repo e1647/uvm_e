@@ -42,8 +42,10 @@ For the full package, use the original download.
   because the original `clkgen.v` may not be redistributed.
 - We removed two developer email addresses from
   `vr_ad/examples/ahb/vr_ad_ahb_regs_and_sets.e`.
+- We converted the line endings of `ex_mtm_layering/examples/ex_mtm_test.e` from
+  Windows to Unix style. Its text is unchanged.
 
-Changed files say so in their header.
+Except for the line endings, changed files say so in their header.
 
 If you hold rights to a file
 here and object to its publication, please open an issue.
