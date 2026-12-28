@@ -1,0 +1,26 @@
+version = 1
+
+# Original files from the UVM e Library 1.2, published on
+# https://forums.accellera.org/files/file/116-uvm-e-library/
+#
+# Copyright notices inside the files take precedence over the one given here.
+# The license follows the Apache-2.0 terms of the download page; see README.md.
+# New files of our own need an SPDX header, or they are credited to Cadence.
+[[annotations]]
+path = [
+    "uvm_examples/**",
+    "uvm_lib/**",
+]
+SPDX-FileCopyrightText = "Cadence Design Systems, Inc."
+SPDX-License-Identifier = "Apache-2.0"
+
+# Files added by e1647
+[[annotations]]
+path = [
+    ".gitattributes",
+    ".gitignore",
+    "README.md",
+    "REUSE.toml",
+]
+SPDX-FileCopyrightText = "e1647 contributors"
+SPDX-License-Identifier = "Apache-2.0"
