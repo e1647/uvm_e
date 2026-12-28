@@ -6,7 +6,7 @@ Developers  :
 Created     : 2001
 Modified    : 2015
 Description : 
-Notes       : 
+Notes       : Modified by e1647: uses xbus_clkgen.sv instead of clkgen.v.
 --------------------------------------------------------------------------- 
 Copyright (c) 2015 Cadence Design Systems,Inc.
 All rights reserved worldwide
@@ -15,7 +15,7 @@ All rights reserved worldwide
 `define TB_XBUS__SV
 
 `include "xbus_if.sv"
-`include "clkgen.v"
+`include "xbus_clkgen.sv"
 `include "arbiter_dut.v"
 
 `include "clock_and_reset_interface.sv"
@@ -42,7 +42,7 @@ module xbus_evc_demo;
    xbus_if  #(.num_of_masters(2)) dut_if();
 
    // Clock
-   clkgen clkgen(clk);
+   xbus_clkgen clkgen(clk);
 
 
 

@@ -5,7 +5,7 @@
 //Developers  : Richard Vialls, Black Cat Electronics Ltd
 //Created     : 22-May-2002
 //Description : 
-//Notes       : 
+//Notes       : Modified by e1647: uses xbus_clkgen.sv instead of clkgen.v.
 //--------------------------------------------------------------------------- 
 //Copyright (c) 2015 Cadence Design Systems,Inc.All rights reserved worldwide
 //(Acquired from Verisity Design,Inc.,2005).
@@ -20,7 +20,7 @@
 
 
 `include "xbus_if.sv"
-`include "clkgen.v"
+`include "xbus_clkgen.sv"
 `include "clock_and_reset_interface.sv"
 `include "xbus_defines.sv"
 `include "simple_ram.sv"
@@ -72,7 +72,7 @@ assign xbus_grant=|xbus_if.sig_grant;
    
   
    // Clock
-   clkgen clkgen(clk);
+   xbus_clkgen clkgen(clk);
 
    // Clocks and reset control
    clock_and_reset_interface   clock_and_reset (
