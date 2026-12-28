@@ -25,3 +25,54 @@
 
 # Empty archive left in the original package
 /uvm_e.tar
+
+# ----------------------------------------------------------------------------
+# Generated files, safe to delete
+
+# Specman: logs, saved states, HDL stubs
+*.elog
+*.esv
+specman.sv
+specman.v
+
+# Xcelium (xrun) and its predecessor Incisive (irun)
+xcelium.d/
+INCA_libs/
+*.history
+*.key
+*.err
+*.diag
+
+# Waveforms and debug databases (SimVision, Indago)
+*.shm/
+.simvision/
+ida.db/
+
+# Coverage
+cov_work/
+
+# Written by the demo scripts
+ncsim_run.tcl
+sim_cmd.txt
+
+# Compiled code
+*.o
+*.so
+
+# Logs
+*.log
+
+# Editor backup, swap and temporary files
+*~
+[._]*.sw[a-p]
+[._]*.un~
+\#*\#
+.\#*
+*.bak
+*.orig
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini

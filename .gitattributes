@@ -1,0 +1,9 @@
+# Normalize line endings
+* text=auto
+
+# e (IEEE 1647) source. Linguist doesn't know "ieee-1647" yet; until it does,
+# this stops the files from being classified as Eiffel.
+*.e text linguist-language=ieee-1647
+
+# Mixed line endings in the original file: keep it unmodified
+/uvm_examples/ex_mtm_layering/examples/ex_mtm_test.e -text
